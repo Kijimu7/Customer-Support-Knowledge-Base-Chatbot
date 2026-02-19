@@ -1,0 +1,22 @@
+.env
+config/token_store/*.json
+config/google_credentials.json
+data/chroma_db/
+
+# Large dataset files — too big for GitHub
+data/csv/multi_answers.csv
+data/csv/multi_questions.csv
+data/csv/single_qna.csv
+
+# Auto-generated sample files
+data/csv/sample_multi_questions.csv
+data/csv/sample_single_qna.csv
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.conda/
+*.egg-info/
+dist/
+build/

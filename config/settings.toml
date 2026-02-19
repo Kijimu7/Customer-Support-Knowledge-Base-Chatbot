@@ -1,0 +1,25 @@
+[llm]
+model = "mistral"
+temperature = 0.1
+request_timeout = 180
+
+[embeddings]
+model = "nomic-embed-text"
+
+[chroma]
+persist_dir = "data/chroma_db"
+similarity = "cosine"
+
+[retrieval]
+top_k = 5
+response_mode = "compact"
+
+[sync]
+interval_minutes = 5
+
+[server]
+port = 8501
+
+[csv]
+watch_dir = "data/csv"
+chunk_rows = 50

@@ -1,0 +1,52 @@
+Category,Question,Answer
+Shipping,How long does standard shipping take?,Standard shipping takes 5-7 business days. Expedited shipping takes 2-3 business days. Overnight shipping is available for next-day delivery.
+Shipping,How much does shipping cost?,Standard shipping is free for orders over $50. Orders under $50 have a flat fee of $5.99. Expedited shipping costs $12.99 and overnight shipping costs $24.99.
+Shipping,Do you ship internationally?,Yes we ship to over 50 countries. International shipping takes 10-21 business days depending on the destination. Additional customs fees may apply.
+Shipping,Can I track my order?,Yes. Once your order ships you will receive a confirmation email with a tracking number. You can track your order on our website under Order History.
+Shipping,What happens if my package is lost?,If your package is lost please contact our support team within 30 days of the expected delivery date. We will send a replacement or issue a full refund.
+Shipping,Can I change my shipping address after placing an order?,You can change your shipping address within 1 hour of placing the order. After that contact support immediately and we will do our best to help.
+Returns,What is your return policy?,We accept returns within 30 days of purchase. Items must be unused and in original packaging. Sale items and digital products are non-refundable.
+Returns,How do I return an item?,Log into your account and go to Order History. Select the order and click Return Item. Print the prepaid return label and drop the package at any shipping carrier location.
+Returns,How long does a refund take?,Once we receive your returned item refunds are processed within 3-5 business days. The amount will appear on your original payment method within 5-10 business days depending on your bank.
+Returns,Can I exchange an item instead of returning it?,Yes. You can request an exchange for a different size or color of the same product. Go to Order History and select Exchange Item. Exchanges are subject to stock availability.
+Returns,Do I have to pay for return shipping?,Return shipping is free for defective or incorrect items. For all other returns a $6.99 return shipping fee will be deducted from your refund.
+Returns,What items cannot be returned?,The following items cannot be returned: digital downloads - gift cards - personalized products - perishable goods - and items marked as final sale.
+Orders,How do I place an order?,Browse our products and click Add to Cart. When ready click View Cart then Proceed to Checkout. Enter your shipping and payment details and click Place Order.
+Orders,Can I cancel my order?,You can cancel your order within 1 hour of placing it. Go to Order History and click Cancel Order. After 1 hour the order may have already been processed and cannot be cancelled.
+Orders,How do I check my order status?,Log into your account and go to Order History. You will see the current status of all your orders including processing - shipped - and delivered.
+Orders,I received the wrong item. What should I do?,We apologize for the error. Please contact our support team within 7 days with your order number and a photo of the incorrect item. We will send the correct item and arrange free return shipping.
+Orders,My order arrived damaged. What should I do?,Please contact support within 7 days of delivery with your order number and photos of the damaged item. We will send a replacement or issue a full refund at no cost to you.
+Orders,Can I modify my order after placing it?,Orders can only be modified within 1 hour of being placed. Contact support immediately if you need to change the quantity or size of an item.
+Payment,What payment methods do you accept?,We accept Visa - MasterCard - American Express - Discover - PayPal - Apple Pay - Google Pay and store gift cards.
+Payment,Is my payment information secure?,Yes. All transactions are encrypted using SSL technology. We do not store your full credit card number. Payments are processed through a PCI-DSS compliant payment gateway.
+Payment,Can I use multiple payment methods?,You can combine a gift card with one other payment method such as a credit card. You cannot use two credit cards on a single order.
+Payment,Why was my payment declined?,Payments can be declined due to incorrect card details or insufficient funds. Try re-entering your card details or contact your bank. You can also try a different payment method.
+Payment,Do you offer buy now pay later?,Yes we partner with Klarna and Afterpay. You can split your purchase into 4 interest-free installments at checkout.
+Payment,How do I apply a discount code?,At checkout enter your discount code in the Promo Code field and click Apply. The discount will be deducted from your order total. Only one promo code can be used per order.
+Account,How do I create an account?,Click Sign Up on the top right of the website. Enter your name - email address and a password. Verify your email by clicking the link we send you and your account will be ready.
+Account,I forgot my password. How do I reset it?,Click Log In then Forgot Password. Enter the email address associated with your account and we will send you a password reset link. The link is valid for 24 hours.
+Account,How do I update my account information?,Log into your account and go to Account Settings. You can update your name - email address - phone number and saved addresses from there.
+Account,How do I delete my account?,Go to Account Settings and scroll to the bottom. Click Delete Account and confirm. All order history and saved data will be permanently removed.
+Account,Can I have multiple accounts?,You may only have one account per email address. However you can save multiple shipping addresses and payment methods within a single account.
+Account,How do I manage my email preferences?,Go to Account Settings then Email Preferences. You can choose which emails you receive including promotions - order updates and newsletters.
+Products,How do I find the right size?,Each product page has a Size Guide link. Click it to see measurements and size recommendations. If you are between sizes we recommend sizing up.
+Products,Are your products covered by a warranty?,Most products come with a 1-year manufacturer warranty against defects. Some premium products have a 2-year warranty. Check the product page for specific warranty details.
+Products,How do I know if a product is in stock?,If an item is in stock you will see an Add to Cart button. If it shows Notify Me the item is currently out of stock. Click Notify Me to receive an email when it is restocked.
+Products,Do you sell gift cards?,Yes we offer digital gift cards in denominations of $25 - $50 - $100 and $200. Gift cards are delivered by email and never expire.
+Products,How do I leave a product review?,After purchasing a product you will receive an email inviting you to leave a review. You can also go to the product page and click Write a Review.
+Technical Support,The website is not loading properly. What should I do?,Try clearing your browser cache and cookies then reload the page. Also try using a different browser or device. If the problem persists please contact our support team.
+Technical Support,I am not receiving email confirmations. What should I do?,Check your spam or junk folder. Add our email to your contacts to prevent filtering. If you still do not receive emails contact support to verify your email address is correct.
+Technical Support,The app keeps crashing. What should I do?,Make sure you have the latest version of the app installed. Try closing and reopening the app. If the issue continues try uninstalling and reinstalling it.
+Technical Support,I cannot log into my account. What should I do?,First try resetting your password using the Forgot Password link. Make sure you are using the correct email address. If you still cannot log in contact our support team.
+Loyalty Program,Do you have a rewards program?,Yes we have a rewards program called Star Rewards. You earn 1 point for every $1 spent. Points can be redeemed for discounts on future purchases.
+Loyalty Program,How do I join the rewards program?,Your account is automatically enrolled in the rewards program when you create an account. You can view your points balance in your account dashboard.
+Loyalty Program,How do I redeem my rewards points?,At checkout you will see an option to Redeem Points. You can use up to 500 points per order. 100 points equals $1 off your order.
+Loyalty Program,Do my rewards points expire?,Points expire after 12 months of account inactivity. As long as you make at least one purchase per year your points will remain active.
+Loyalty Program,Do I earn points on sale items?,Yes you earn points on all purchases including sale items. You do not earn points on shipping fees - taxes or gift card purchases.
+Contact,How do I contact customer support?,You can reach us by live chat on our website Monday to Friday 9am to 6pm. You can also email us at support@company.com or call us at 1-800-123-4567.
+Contact,What are your customer support hours?,Live chat and phone support is available Monday to Friday from 9am to 6pm Eastern Time. Email support is available 24 hours and we respond within 1 business day.
+Contact,How long does it take to get a response from support?,Live chat responses are immediate during business hours. Phone calls are answered within 2 minutes on average. Email inquiries are responded to within 1 business day.
+Contact,Do you have a physical store?,Yes we have retail locations in New York - Los Angeles - Chicago and Miami. Visit our Store Locator page to find the nearest location and view store hours.
+Promotions,How do I find out about sales and promotions?,Sign up for our email newsletter to receive exclusive deals. You can also follow us on social media or check our website for current promotions.
+Promotions,Can I use a promo code on sale items?,Promo codes cannot be applied to already discounted sale items unless the promotion specifically states otherwise.
+Promotions,How often do you have sales?,We run seasonal sales during major holidays including Black Friday - Cyber Monday and end of season clearances. Rewards members also get exclusive member-only discounts.

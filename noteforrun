@@ -1,0 +1,4 @@
+1. conda env list    
+2.  conda activate <your-env-name>
+    cd "C:\Users\Saori\Q&A2"  
+  streamlit run frontend/app.py
